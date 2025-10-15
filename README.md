@@ -1,1 +1,2 @@
-# Electricity-Consumption-Analysis-
+Electricity Consumption Analysis:-
+Analyzed city-level electricity consumption and tariff data using Python, pandas, and seaborn to uncover energy usage trends and billing insights. Merged datasets, engineered a billing feature, and visualized patterns to compare cities and providers. The project demonstrates strong analytical and data visualization skills relevant to real-world decision-making in energy analytics.
